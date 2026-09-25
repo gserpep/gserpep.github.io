@@ -16,7 +16,7 @@ See [Google Scholar](https://scholar.google.com/citations?user=okTZ0VgAAAAJ&hl=e
 <em>  - 2026, under review <br/>
 
 **<span style="color:#614e43"> FedAgree: Label-Free Performance Estimation under Distribution Shift for Federated Medical Imaging Analysis</span>**
-[\[miccai\]]()<br/> **Giuseppe Serra**, Ben Werner, and Florian Buettner <br/> 
+[\[miccai\]](https://papers.miccai.org/miccai-2026/paper/5130_paper.pdf)<br/> **Giuseppe Serra**, Ben Werner, and Florian Buettner <br/> 
 <em>  - 2026 Medical Image Computing and Computer Assisted Intervention (**MICCAI**) <br/>
 <em>  - 2026 International Conference on Learning Representations (**ICLR**), Catch, Adapt, and Operate: Monitoring ML Models Under Drift Workshop [\[openreview\]](https://openreview.net/forum?id=cg5Cr8U4Tt)
 
