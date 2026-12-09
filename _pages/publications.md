@@ -15,6 +15,10 @@ See [Google Scholar](https://scholar.google.com/citations?user=okTZ0VgAAAAJ&hl=e
 [\[arxiv\]](https://arxiv.org/abs/2607.00784)<br/> Lukas Kuhn, **Giuseppe Serra**, Randall Balestriero, and Florian Buettner <br/> 
 <em>  - 2026, under review <br/>
 
+**<span style="color:#614e43"> ProtFunc: A Shared Sequence–Structure Backbone for Joint and Task-Specialized Protein Function Prediction</span>**
+[\[biorxiv\]](https://www.biorxiv.org/content/10.64898/2026.12.02.770713v1)<br/> Timothy Voss, Tyra Stickel, Dustin Eisenhardt, Florian Buettner and **Giuseppe Serra**  <br/> 
+<em>  - 2026, preprint <br/>
+
 **<span style="color:#614e43"> FedAgree: Label-Free Performance Estimation under Distribution Shift for Federated Medical Imaging Analysis</span>**
 [\[miccai\]](https://papers.miccai.org/miccai-2026/paper/5130_paper.pdf)<br/> **Giuseppe Serra**, Ben Werner, and Florian Buettner <br/> 
 <em>  - 2026 Medical Image Computing and Computer Assisted Intervention (**MICCAI**) <br/>
