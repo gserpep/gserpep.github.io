@@ -8,8 +8,8 @@ See [Google Scholar](https://scholar.google.com/citations?user=okTZ0VgAAAAJ&hl=e
 <sub> * denotes equal contribution </sub>
 
 **<span style="color:#614e43"> LeVJEPA: Efficient \& Scalable Video Pretraining without the Heuristics</span>**
-[\[arxiv\]](https://arxiv.org/abs/2607.00784)<br/> Lukas Kuhn, Lucas Maes, **Giuseppe Serra**, Quentin Le Lidec, Yann LeCun, Randall Balestriero, and Florian Buettner <br/> 
-<em>  - 2026, under review <br/>
+[\[openreview\]](https://openreview.net/forum?id=p6BV8mTYj3)<br/> Lukas Kuhn, Lucas Maes, **Giuseppe Serra**, Quentin Le Lidec, Yann LeCun, Randall Balestriero, and Florian Buettner <br/> 
+<em>  - 2027, International Conference on Learning Representations (**ICLR**) <br/>
 
 **<span style="color:#614e43"> LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives</span>**
 [\[arxiv\]](https://arxiv.org/abs/2607.00784)<br/> Lukas Kuhn, **Giuseppe Serra**, Randall Balestriero, and Florian Buettner <br/> 
